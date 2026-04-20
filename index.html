@@ -3,20 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Rex Energy | UAE Refinery &amp; Industrial Energy Solutions</title>
-    <meta id="page-description" name="description"
-      content="Rex Energy is a UAE-based oil refinery delivering industrial refining, storage coordination, and export-oriented energy solutions." />
+    <title>Rex Energy | UAE Refinery & Industrial Energy Solutions</title>
+    <meta
+      id="page-description"
+      name="description"
+      content="Rex Energy is a UAE-based oil refinery delivering industrial refining, storage coordination, and export-oriented energy solutions."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&family=Noto+Naskh+Arabic:wght@400;500;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body data-page="home">
-    <canvas id="bg-canvas"></canvas>
     <div class="progress-line" aria-hidden="true"></div>
     <div class="site-shell">
-
-      <!-- TOPBAR -->
       <header class="topbar">
         <a class="brand" href="index.html" aria-label="Rex Energy home">
           <span class="brand-mark">R</span>
@@ -43,16 +46,10 @@
       </header>
 
       <main id="home">
-
-        <!-- HERO -->
         <section class="hero parallax-section">
           <div class="hero-copy">
             <p class="eyebrow reveal" data-i18n="home.hero.eyebrow">Advanced Energy Infrastructure</p>
-            <h1 class="reveal">
-              <span data-i18n="home.hero.titleLine1">Precision</span>
-              <span class="gold-word" data-i18n="home.hero.titleLine2">Refining.</span>
-              <span data-i18n="home.hero.titleLine3">Global Reach.</span>
-            </h1>
+            <h1 class="reveal" data-i18n="home.hero.title">Precision Refining for a Fast-Moving Global Market.</h1>
             <p class="hero-text reveal" data-i18n="home.hero.text">
               Rex Energy is a UAE-based oil refinery focused on operational reliability, export readiness, storage coordination, and modern industrial performance across the energy value chain.
             </p>
@@ -89,57 +86,10 @@
               <div class="flow-line flow-b"></div>
               <div class="signal signal-a"></div>
               <div class="signal signal-b"></div>
-              <!-- Inline SVG overlay for extra detail -->
-              <svg class="refinery-illustration" viewBox="0 0 400 360" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <defs>
-                  <linearGradient id="pg" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="rgba(200,164,90,0)" />
-                    <stop offset="40%" stop-color="rgba(200,164,90,0.6)" />
-                    <stop offset="100%" stop-color="rgba(200,164,90,0)" />
-                  </linearGradient>
-                </defs>
-                <!-- Ground level pipes -->
-                <rect x="40" y="280" width="320" height="4" rx="2" fill="url(#pg)" opacity="0.5"/>
-                <rect x="40" y="296" width="220" height="3" rx="1.5" fill="url(#pg)" opacity="0.35"/>
-                <!-- Pipeline connectors -->
-                <line x1="80" y1="250" x2="80" y2="284" stroke="rgba(200,164,90,0.3)" stroke-width="2"/>
-                <line x1="180" y1="230" x2="180" y2="284" stroke="rgba(200,164,90,0.3)" stroke-width="2"/>
-                <line x1="280" y1="260" x2="280" y2="284" stroke="rgba(200,164,90,0.3)" stroke-width="2"/>
-                <!-- Animated flow dot -->
-                <circle r="4" fill="rgba(200,164,90,0.9)">
-                  <animateMotion dur="4s" repeatCount="indefinite" path="M40,282 L360,282"/>
-                </circle>
-                <circle r="3" fill="rgba(217,74,20,0.8)">
-                  <animateMotion dur="6s" repeatCount="indefinite" begin="2s" path="M260,298 L40,298"/>
-                </circle>
-                <!-- Ground line -->
-                <line x1="20" y1="315" x2="380" y2="315" stroke="rgba(200,164,90,0.15)" stroke-width="1"/>
-              </svg>
             </div>
           </div>
         </section>
 
-        <!-- TICKER -->
-        <div class="ticker-bar" role="marquee" aria-label="Key capabilities">
-          <div class="ticker-inner">
-            <div class="ticker-item" data-i18n="ticker.refining">Crude Oil Refining</div>
-            <div class="ticker-item" data-i18n="ticker.storage">Bulk Liquid Storage</div>
-            <div class="ticker-item" data-i18n="ticker.marine">Marine Terminals</div>
-            <div class="ticker-item" data-i18n="ticker.pipeline">Pipeline Distribution</div>
-            <div class="ticker-item" data-i18n="ticker.iso">ISO Certified Operations</div>
-            <div class="ticker-item" data-i18n="ticker.uae">UAE Strategic Hub</div>
-            <div class="ticker-item" data-i18n="ticker.ops">24/7 Operations</div>
-            <div class="ticker-item" data-i18n="ticker.refining">Crude Oil Refining</div>
-            <div class="ticker-item" data-i18n="ticker.storage">Bulk Liquid Storage</div>
-            <div class="ticker-item" data-i18n="ticker.marine">Marine Terminals</div>
-            <div class="ticker-item" data-i18n="ticker.pipeline">Pipeline Distribution</div>
-            <div class="ticker-item" data-i18n="ticker.iso">ISO Certified Operations</div>
-            <div class="ticker-item" data-i18n="ticker.uae">UAE Strategic Hub</div>
-            <div class="ticker-item" data-i18n="ticker.ops">24/7 Operations</div>
-          </div>
-        </div>
-
-        <!-- INFO STRIP -->
         <section class="info-strip stagger-group">
           <div class="reveal">
             <span data-i18n="home.strip.oneTitle">Industrial Strength</span>
@@ -155,11 +105,10 @@
           </div>
         </section>
 
-        <!-- VISUAL GALLERY -->
         <section class="section motion-gallery">
           <div class="section-heading reveal">
             <p class="eyebrow" data-i18n="home.visuals.eyebrow">Dynamic Systems</p>
-            <h2 data-i18n="home.visuals.title">Industrial infrastructure, always in motion.</h2>
+            <h2 data-i18n="home.visuals.title">Scroll through moving industrial scenes built to give the brand more energy.</h2>
           </div>
           <div class="visual-showcase stagger-group">
             <article class="visual-card reveal scroll-float" data-scroll-speed="0.08">
@@ -174,6 +123,7 @@
                 <p data-i18n="home.visuals.card1Text">Layered flow lines and live pulses create a sense of throughput and controlled movement.</p>
               </div>
             </article>
+
             <article class="visual-card reveal scroll-float" data-scroll-speed="0.14">
               <div class="visual-frame visual-storage" aria-hidden="true">
                 <div class="visual-grid"></div>
@@ -183,9 +133,10 @@
               </div>
               <div class="visual-copy">
                 <h3 data-i18n="home.visuals.card2Title">Storage Depth</h3>
-                <p data-i18n="home.visuals.card2Text">Animated storage silhouettes and fluid bands make the section feel dimensional while scrolling.</p>
+                <p data-i18n="home.visuals.card2Text">Animated storage silhouettes and fluid bands make the section feel more dimensional while scrolling.</p>
               </div>
             </article>
+
             <article class="visual-card reveal scroll-float" data-scroll-speed="0.11">
               <div class="visual-frame visual-export" aria-hidden="true">
                 <div class="visual-grid"></div>
@@ -202,7 +153,6 @@
           </div>
         </section>
 
-        <!-- ABOUT -->
         <section class="section about-section" id="about">
           <div class="section-heading reveal">
             <p class="eyebrow" data-i18n="home.about.eyebrow">Who We Are</p>
@@ -224,7 +174,6 @@
           </div>
         </section>
 
-        <!-- CAPABILITIES -->
         <section class="section capabilities-section" id="capabilities">
           <div class="section-heading reveal">
             <p class="eyebrow" data-i18n="home.capabilities.eyebrow">Capabilities</p>
@@ -234,7 +183,7 @@
             <div class="capability-panel reveal">
               <button class="capability-tab active" data-target="refining" data-i18n="home.capabilities.tab1">Refining Operations</button>
               <button class="capability-tab" data-target="storage" data-i18n="home.capabilities.tab2">Storage Coordination</button>
-              <button class="capability-tab" data-target="logistics" data-i18n="home.capabilities.tab3">Export &amp; Logistics</button>
+              <button class="capability-tab" data-target="logistics" data-i18n="home.capabilities.tab3">Export & Logistics</button>
             </div>
             <div class="capability-content reveal">
               <article class="capability-card active" data-panel="refining">
@@ -246,22 +195,23 @@
                 <p data-i18n="home.capabilities.card2Text">Integrated planning for inventory movement, holding strategies, and downstream timing across commercial operations.</p>
               </article>
               <article class="capability-card" data-panel="logistics">
-                <h3 data-i18n="home.capabilities.card3Title">Export &amp; Logistics</h3>
+                <h3 data-i18n="home.capabilities.card3Title">Export & Logistics</h3>
                 <p data-i18n="home.capabilities.card3Text">Responsive coordination for customers requiring efficient regional dispatch, international positioning, and supply chain confidence.</p>
               </article>
             </div>
           </div>
         </section>
 
-        <!-- LOCATION -->
         <section class="section map-section" id="location">
           <div class="section-heading reveal">
             <p class="eyebrow" data-i18n="home.map.eyebrow">UAE Presence</p>
             <h2 data-i18n="home.map.title">Operating from one of the world's most connected energy corridors.</h2>
           </div>
           <div class="map-layout">
-            <div class="map-copy reveal">
-              <p data-i18n="home.map.text">Rex Energy serves partners across the Gulf and international energy markets from the United Arab Emirates, where refining, shipping access, and commercial infrastructure align.</p>
+            <div class="map-copy glass-card reveal">
+              <p data-i18n="home.map.text">
+                Rex Energy serves partners across the Gulf and international energy markets from the United Arab Emirates, where refining, shipping access, and commercial infrastructure align.
+              </p>
               <div class="contact-points location-points">
                 <div>
                   <span data-i18n="home.map.regionLabel">Region</span>
@@ -282,13 +232,12 @@
                 title="Map of the United Arab Emirates"
                 src="https://www.google.com/maps?q=United%20Arab%20Emirates&z=6&output=embed"
                 loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade">
-              </iframe>
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
             </div>
           </div>
         </section>
 
-        <!-- CONTACT -->
         <section class="section contact-section" id="contact">
           <div class="contact-copy reveal">
             <p class="eyebrow" data-i18n="home.contact.eyebrow">Contact Rex Energy</p>
@@ -310,12 +259,12 @@
             </div>
           </div>
 
-          <form class="contact-form reveal" id="contactForm"
-            action="https://formsubmit.co/contact@rexenergy.ae" method="POST" novalidate>
+          <form class="contact-form reveal" id="contactForm" action="https://formsubmit.co/contact@rexenergy.ae" method="POST" novalidate>
             <input type="hidden" name="_subject" value="New Rex Energy Website Inquiry" />
             <input type="hidden" name="_captcha" value="false" />
             <input type="hidden" name="_template" value="table" />
             <input type="hidden" name="_next" value="thank-you.html" />
+
             <div class="field-row">
               <label>
                 <span data-i18n="form.nameLabel">Full Name</span>
@@ -326,6 +275,7 @@
                 <input type="text" name="company" placeholder="Company name" data-i18n-placeholder="form.companyPlaceholder" required />
               </label>
             </div>
+
             <div class="field-row">
               <label>
                 <span data-i18n="form.emailLabel">Email</span>
@@ -336,17 +286,18 @@
                 <input type="tel" name="phone" placeholder="+971 ..." data-i18n-placeholder="form.phonePlaceholder" required />
               </label>
             </div>
+
             <label>
               <span data-i18n="form.messageLabel">Project Details</span>
               <textarea name="message" rows="5" placeholder="Tell us about your inquiry, supply requirements, or partnership goals." data-i18n-placeholder="form.messagePlaceholder" required></textarea>
             </label>
+
             <div class="form-footer">
               <button type="submit" class="primary-button" data-i18n="form.submit">Send Inquiry</button>
               <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
             </div>
           </form>
         </section>
-
       </main>
 
       <footer class="site-footer reveal">
@@ -362,120 +313,7 @@
         </div>
       </footer>
     </div>
-
     <script src="translations.js"></script>
     <script src="script.js"></script>
-    <script>
-    /* ── CANVAS BACKGROUND ─────────────────────────────── */
-    (function() {
-      const canvas = document.getElementById('bg-canvas');
-      const ctx = canvas.getContext('2d');
-      let W, H, time = 0;
-
-      function resize() {
-        W = canvas.width = window.innerWidth;
-        H = canvas.height = window.innerHeight;
-      }
-      resize();
-      window.addEventListener('resize', resize);
-
-      // Particles
-      const particles = Array.from({ length: 120 }, () => ({
-        x: Math.random() * 1,
-        y: Math.random() * 1,
-        vx: (Math.random() - 0.5) * 0.0003,
-        vy: (Math.random() - 0.5) * 0.0003,
-        size: Math.random() * 1.2 + 0.2,
-        opacity: Math.random() * 0.4 + 0.05,
-        gold: Math.random() > 0.75,
-      }));
-
-      // Pipeline streaks
-      const streaks = Array.from({ length: 8 }, () => ({
-        x: Math.random(),
-        y: Math.random(),
-        angle: Math.random() * Math.PI * 0.5 - Math.PI * 0.25,
-        speed: Math.random() * 0.0006 + 0.0002,
-        len: Math.random() * 0.18 + 0.06,
-        opacity: Math.random() * 0.1 + 0.02,
-        width: Math.random() * 1.2 + 0.3,
-      }));
-
-      // Ripples
-      const ripples = Array.from({ length: 5 }, (_, i) => ({
-        x: Math.random(), y: Math.random(),
-        r: (i / 5),
-        speed: Math.random() * 0.002 + 0.001,
-        maxR: Math.random() * 0.12 + 0.04,
-        opacity: Math.random() * 0.06 + 0.02,
-      }));
-
-      function draw() {
-        time += 0.008;
-        ctx.clearRect(0, 0, W, H);
-
-        // Particles
-        particles.forEach(p => {
-          p.x += p.vx; p.y += p.vy;
-          if (p.x < 0) p.x = 1; if (p.x > 1) p.x = 0;
-          if (p.y < 0) p.y = 1; if (p.y > 1) p.y = 0;
-          ctx.beginPath();
-          ctx.arc(p.x * W, p.y * H, p.size, 0, Math.PI * 2);
-          ctx.fillStyle = p.gold
-            ? `rgba(200,164,90,${p.opacity})`
-            : `rgba(100,120,150,${p.opacity * 0.5})`;
-          ctx.fill();
-        });
-
-        // Streaks
-        streaks.forEach(s => {
-          s.x += Math.cos(s.angle) * s.speed;
-          s.y += Math.sin(s.angle) * s.speed;
-          if (s.x > 1.2 || s.x < -0.2 || s.y > 1.2 || s.y < -0.2) {
-            s.x = Math.random() > 0.5 ? 0 : Math.random();
-            s.y = Math.random() > 0.5 ? Math.random() : 0;
-          }
-          const sx = s.x * W, sy = s.y * H;
-          const ex = sx + Math.cos(s.angle) * s.len * W;
-          const ey = sy + Math.sin(s.angle) * s.len * H;
-          const grad = ctx.createLinearGradient(sx, sy, ex, ey);
-          grad.addColorStop(0, `rgba(200,164,90,0)`);
-          grad.addColorStop(0.5, `rgba(200,164,90,${s.opacity})`);
-          grad.addColorStop(1, `rgba(200,164,90,0)`);
-          ctx.beginPath();
-          ctx.moveTo(sx, sy);
-          ctx.lineTo(ex, ey);
-          ctx.strokeStyle = grad;
-          ctx.lineWidth = s.width;
-          ctx.lineCap = 'round';
-          ctx.stroke();
-        });
-
-        // Ripples
-        ripples.forEach(r => {
-          r.r += r.speed;
-          if (r.r > r.maxR) { r.r = 0; r.x = Math.random(); r.y = Math.random(); }
-          const fade = 1 - r.r / r.maxR;
-          ctx.beginPath();
-          ctx.arc(r.x * W, r.y * H, r.r * Math.min(W, H), 0, Math.PI * 2);
-          ctx.strokeStyle = `rgba(200,164,90,${r.opacity * fade})`;
-          ctx.lineWidth = 1;
-          ctx.stroke();
-        });
-
-        // Scan line
-        const scanY = ((time * 25) % (H + 60)) - 30;
-        const sg = ctx.createLinearGradient(0, scanY - 40, 0, scanY + 40);
-        sg.addColorStop(0, 'rgba(200,164,90,0)');
-        sg.addColorStop(0.5, 'rgba(200,164,90,0.012)');
-        sg.addColorStop(1, 'rgba(200,164,90,0)');
-        ctx.fillStyle = sg;
-        ctx.fillRect(0, scanY - 40, W, 80);
-
-        requestAnimationFrame(draw);
-      }
-      draw();
-    })();
-    </script>
   </body>
 </html>

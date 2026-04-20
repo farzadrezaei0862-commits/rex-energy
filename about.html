@@ -4,14 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About Rex Energy | UAE Refinery Partner</title>
-    <meta id="page-description" name="description" content="Learn about Rex Energy, a UAE-based refinery company built around operational discipline, industrial trust, and long-term energy partnerships." />
+    <meta
+      id="page-description"
+      name="description"
+      content="Learn about Rex Energy, a UAE-based refinery company built around operational discipline, industrial trust, and long-term energy partnerships."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&family=Noto+Naskh+Arabic:wght@400;500;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body data-page="about">
-    <canvas id="bg-canvas"></canvas>
     <div class="progress-line" aria-hidden="true"></div>
     <div class="site-shell">
       <header class="topbar">
@@ -42,7 +48,9 @@
         <section class="page-hero parallax-section">
           <p class="eyebrow reveal" data-i18n="about.hero.eyebrow">About Rex Energy</p>
           <h1 class="reveal" data-i18n="about.hero.title">A refinery partner built for clarity, reliability, and commercial confidence.</h1>
-          <p class="hero-text reveal" data-i18n="about.hero.text">Rex Energy is positioned to support industrial customers who value disciplined refining operations, practical coordination, and a responsive energy partner anchored in the UAE.</p>
+          <p class="hero-text reveal" data-i18n="about.hero.text">
+            Rex Energy is positioned to support industrial customers who value disciplined refining operations, practical coordination, and a responsive energy partner anchored in the UAE.
+          </p>
         </section>
 
         <section class="section">
@@ -112,31 +120,5 @@
     </div>
     <script src="translations.js"></script>
     <script src="script.js"></script>
-    <script>
-    (function() {
-      const canvas = document.getElementById('bg-canvas');
-      const ctx = canvas.getContext('2d');
-      let W, H, time = 0;
-      function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
-      resize(); window.addEventListener('resize', resize);
-      const particles = Array.from({ length: 80 }, () => ({ x: Math.random(), y: Math.random(), vx: (Math.random()-.5)*0.0003, vy: (Math.random()-.5)*0.0003, size: Math.random()*1+0.2, opacity: Math.random()*0.3+0.04, gold: Math.random()>0.7 }));
-      function draw() {
-        time += 0.008; ctx.clearRect(0, 0, W, H);
-        particles.forEach(p => {
-          p.x += p.vx; p.y += p.vy;
-          if (p.x<0) p.x=1; if (p.x>1) p.x=0; if (p.y<0) p.y=1; if (p.y>1) p.y=0;
-          ctx.beginPath(); ctx.arc(p.x*W, p.y*H, p.size, 0, Math.PI*2);
-          ctx.fillStyle = p.gold ? `rgba(200,164,90,${p.opacity})` : `rgba(100,120,150,${p.opacity*0.4})`;
-          ctx.fill();
-        });
-        const scanY = ((time*20)%(H+60))-30;
-        const sg = ctx.createLinearGradient(0,scanY-30,0,scanY+30);
-        sg.addColorStop(0,'rgba(200,164,90,0)'); sg.addColorStop(.5,'rgba(200,164,90,0.01)'); sg.addColorStop(1,'rgba(200,164,90,0)');
-        ctx.fillStyle=sg; ctx.fillRect(0,scanY-30,W,60);
-        requestAnimationFrame(draw);
-      }
-      draw();
-    })();
-    </script>
   </body>
 </html>

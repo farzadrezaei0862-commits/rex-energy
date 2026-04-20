@@ -7,11 +7,13 @@
     <meta id="page-description" name="description" content="Thank you for contacting Rex Energy." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&family=Noto+Naskh+Arabic:wght@400;500;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body data-page="thank-you">
-    <canvas id="bg-canvas"></canvas>
     <div class="site-shell narrow-shell">
       <header class="simple-topbar">
         <div class="lang-switcher" aria-label="Language switcher">
@@ -24,34 +26,14 @@
         <div class="glass-card reveal visible">
           <p class="eyebrow" data-i18n="thankYou.eyebrow">Message Sent</p>
           <h1 data-i18n="thankYou.title">Thanks for reaching out to Rex Energy.</h1>
-          <p class="hero-text" data-i18n="thankYou.text">Your inquiry has been submitted. A member of the team can now review it and follow up using the details you provided.</p>
+          <p class="hero-text" data-i18n="thankYou.text">
+            Your inquiry has been submitted. A member of the team can now review it and follow up using the details you provided.
+          </p>
           <a class="primary-button" href="index.html" data-i18n="thankYou.button">Return to Home</a>
         </div>
       </main>
     </div>
     <script src="translations.js"></script>
     <script src="script.js"></script>
-    <script>
-    (function() {
-      const canvas = document.getElementById('bg-canvas');
-      const ctx = canvas.getContext('2d');
-      let W, H, time = 0;
-      function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
-      resize(); window.addEventListener('resize', resize);
-      const particles = Array.from({ length: 60 }, () => ({ x: Math.random(), y: Math.random(), vx: (Math.random()-.5)*0.0003, vy: (Math.random()-.5)*0.0003, size: Math.random()*1+0.2, opacity: Math.random()*0.3+0.04, gold: Math.random()>0.7 }));
-      function draw() {
-        time += 0.008; ctx.clearRect(0, 0, W, H);
-        particles.forEach(p => {
-          p.x += p.vx; p.y += p.vy;
-          if (p.x<0) p.x=1; if (p.x>1) p.x=0; if (p.y<0) p.y=1; if (p.y>1) p.y=0;
-          ctx.beginPath(); ctx.arc(p.x*W, p.y*H, p.size, 0, Math.PI*2);
-          ctx.fillStyle = p.gold ? `rgba(200,164,90,${p.opacity})` : `rgba(100,120,150,${p.opacity*0.4})`;
-          ctx.fill();
-        });
-        requestAnimationFrame(draw);
-      }
-      draw();
-    })();
-    </script>
   </body>
 </html>
