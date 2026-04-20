@@ -4,69 +4,68 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Careers | Rex Energy</title>
-    <meta
-      name="description"
-      content="Careers at Rex Energy in the UAE. Join a refinery team focused on operational excellence, safety, and long-term industrial growth."
-    />
+    <meta id="page-description" name="description" content="Careers at Rex Energy in the UAE. Join a refinery team focused on operational excellence, safety, and long-term industrial growth." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&family=Noto+Naskh+Arabic:wght@400;500;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body data-page="careers">
+    <canvas id="bg-canvas"></canvas>
     <div class="progress-line" aria-hidden="true"></div>
     <div class="site-shell">
       <header class="topbar">
         <a class="brand" href="index.html" aria-label="Rex Energy home">
           <span class="brand-mark">R</span>
           <span class="brand-text">
-            <strong>Rex Energy</strong>
-            <small>UAE Refinery Operations</small>
+            <strong data-i18n="brand.name">Rex Energy</strong>
+            <small data-i18n="brand.tagline">UAE Refinery Operations</small>
           </span>
         </a>
         <nav class="nav">
-          <a data-nav="home" href="index.html">Home</a>
-          <a data-nav="about" href="about.html">About</a>
-          <a data-nav="services" href="services.html">Services</a>
-          <a data-nav="careers" href="careers.html">Careers</a>
+          <a data-nav="home" href="index.html" data-i18n="nav.home">Home</a>
+          <a data-nav="about" href="about.html" data-i18n="nav.about">About</a>
+          <a data-nav="services" href="services.html" data-i18n="nav.services">Services</a>
+          <a data-nav="careers" href="careers.html" data-i18n="nav.careers">Careers</a>
         </nav>
-        <a class="nav-cta" href="index.html#contact">Contact Team</a>
+        <div class="topbar-actions">
+          <div class="lang-switcher" aria-label="Language switcher">
+            <button type="button" class="lang-btn" data-lang-btn="en">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="ar">AR</button>
+            <button type="button" class="lang-btn" data-lang-btn="fa">FA</button>
+          </div>
+          <a class="nav-cta" href="index.html#contact" data-i18n="cta.contactTeam">Contact Team</a>
+        </div>
       </header>
 
       <main>
         <section class="page-hero parallax-section">
-          <p class="eyebrow reveal">Careers</p>
-          <h1 class="reveal">Build your next chapter with an industrial team that values discipline and growth.</h1>
-          <p class="hero-text reveal">
-            Rex Energy is interested in people who care about execution, safety,
-            responsibility, and the future of industrial energy operations in the UAE.
-          </p>
+          <p class="eyebrow reveal" data-i18n="careers.hero.eyebrow">Careers</p>
+          <h1 class="reveal" data-i18n="careers.hero.title">Build your next chapter with an industrial team that values discipline and growth.</h1>
+          <p class="hero-text reveal" data-i18n="careers.hero.text">Rex Energy is interested in people who care about execution, safety, responsibility, and the future of industrial energy operations in the UAE.</p>
         </section>
 
         <section class="section">
           <div class="section-heading reveal">
-            <p class="eyebrow">Opportunities</p>
-            <h2>Representative roles for a growing refinery operation.</h2>
+            <p class="eyebrow" data-i18n="careers.roles.eyebrow">Opportunities</p>
+            <h2 data-i18n="careers.roles.title">Representative roles for a growing refinery operation.</h2>
           </div>
           <div class="career-grid stagger-group">
             <article class="glass-card reveal">
-              <h3>Operations Engineer</h3>
-              <p>Support process reliability, operational reporting, and plant performance initiatives.</p>
+              <h3 data-i18n="careers.card1Title">Operations Engineer</h3>
+              <p data-i18n="careers.card1Text">Support process reliability, operational reporting, and plant performance initiatives.</p>
             </article>
             <article class="glass-card reveal">
-              <h3>Maintenance Planner</h3>
-              <p>Coordinate scheduled maintenance activities with a strong focus on continuity and safety.</p>
+              <h3 data-i18n="careers.card2Title">Maintenance Planner</h3>
+              <p data-i18n="careers.card2Text">Coordinate scheduled maintenance activities with a strong focus on continuity and safety.</p>
             </article>
             <article class="glass-card reveal">
-              <h3>Logistics Coordinator</h3>
-              <p>Help align movements, communication, and export-facing operational planning.</p>
+              <h3 data-i18n="careers.card3Title">Logistics Coordinator</h3>
+              <p data-i18n="careers.card3Text">Help align movements, communication, and export-facing operational planning.</p>
             </article>
             <article class="glass-card reveal">
-              <h3>Commercial Analyst</h3>
-              <p>Support market-facing coordination, customer communication, and internal planning visibility.</p>
+              <h3 data-i18n="careers.card4Title">Commercial Analyst</h3>
+              <p data-i18n="careers.card4Text">Support market-facing coordination, customer communication, and internal planning visibility.</p>
             </article>
           </div>
         </section>
@@ -74,28 +73,51 @@
         <section class="section">
           <div class="cta-banner reveal">
             <div>
-              <p class="eyebrow">Join the Team</p>
-              <h3>Interested in future opportunities at Rex Energy?</h3>
-              <p>Send your profile and interest area through the main contact form and our team can route it internally.</p>
+              <p class="eyebrow" data-i18n="careers.cta.eyebrow">Join the Team</p>
+              <h3 data-i18n="careers.cta.title">Interested in future opportunities at Rex Energy?</h3>
+              <p data-i18n="careers.cta.text">Send your profile and interest area through the main contact form and our team can route it internally.</p>
             </div>
-            <a class="primary-button" href="index.html#contact">Send Your Details</a>
+            <a class="primary-button" href="index.html#contact" data-i18n="careers.cta.button">Send Your Details</a>
           </div>
         </section>
       </main>
 
       <footer class="site-footer reveal">
         <div>
-          <strong>Rex Energy</strong>
-          <p>Industrial refining and energy coordination from the UAE.</p>
+          <strong data-i18n="brand.name">Rex Energy</strong>
+          <p data-i18n="footer.tagline">Industrial refining and energy coordination from the UAE.</p>
         </div>
         <div class="footer-links">
-          <a href="index.html">Home</a>
-          <a href="about.html">About</a>
-          <a href="services.html">Services</a>
-          <a href="index.html#contact">Contact</a>
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="services.html" data-i18n="nav.services">Services</a>
+          <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
         </div>
       </footer>
     </div>
+    <script src="translations.js"></script>
     <script src="script.js"></script>
+    <script>
+    (function() {
+      const canvas = document.getElementById('bg-canvas');
+      const ctx = canvas.getContext('2d');
+      let W, H, time = 0;
+      function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
+      resize(); window.addEventListener('resize', resize);
+      const particles = Array.from({ length: 80 }, () => ({ x: Math.random(), y: Math.random(), vx: (Math.random()-.5)*0.0003, vy: (Math.random()-.5)*0.0003, size: Math.random()*1+0.2, opacity: Math.random()*0.3+0.04, gold: Math.random()>0.7 }));
+      function draw() {
+        time += 0.008; ctx.clearRect(0, 0, W, H);
+        particles.forEach(p => {
+          p.x += p.vx; p.y += p.vy;
+          if (p.x<0) p.x=1; if (p.x>1) p.x=0; if (p.y<0) p.y=1; if (p.y>1) p.y=0;
+          ctx.beginPath(); ctx.arc(p.x*W, p.y*H, p.size, 0, Math.PI*2);
+          ctx.fillStyle = p.gold ? `rgba(200,164,90,${p.opacity})` : `rgba(100,120,150,${p.opacity*0.4})`;
+          ctx.fill();
+        });
+        requestAnimationFrame(draw);
+      }
+      draw();
+    })();
+    </script>
   </body>
 </html>

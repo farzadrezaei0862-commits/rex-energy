@@ -4,95 +4,93 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About Rex Energy | UAE Refinery Partner</title>
-    <meta
-      name="description"
-      content="Learn about Rex Energy, a UAE-based refinery company built around operational discipline, industrial trust, and long-term energy partnerships."
-    />
+    <meta id="page-description" name="description" content="Learn about Rex Energy, a UAE-based refinery company built around operational discipline, industrial trust, and long-term energy partnerships." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&family=Noto+Naskh+Arabic:wght@400;500;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body data-page="about">
+    <canvas id="bg-canvas"></canvas>
     <div class="progress-line" aria-hidden="true"></div>
     <div class="site-shell">
       <header class="topbar">
         <a class="brand" href="index.html" aria-label="Rex Energy home">
           <span class="brand-mark">R</span>
           <span class="brand-text">
-            <strong>Rex Energy</strong>
-            <small>UAE Refinery Operations</small>
+            <strong data-i18n="brand.name">Rex Energy</strong>
+            <small data-i18n="brand.tagline">UAE Refinery Operations</small>
           </span>
         </a>
         <nav class="nav">
-          <a data-nav="home" href="index.html">Home</a>
-          <a data-nav="about" href="about.html">About</a>
-          <a data-nav="services" href="services.html">Services</a>
-          <a data-nav="careers" href="careers.html">Careers</a>
+          <a data-nav="home" href="index.html" data-i18n="nav.home">Home</a>
+          <a data-nav="about" href="about.html" data-i18n="nav.about">About</a>
+          <a data-nav="services" href="services.html" data-i18n="nav.services">Services</a>
+          <a data-nav="careers" href="careers.html" data-i18n="nav.careers">Careers</a>
         </nav>
-        <a class="nav-cta" href="index.html#contact">Contact Team</a>
+        <div class="topbar-actions">
+          <div class="lang-switcher" aria-label="Language switcher">
+            <button type="button" class="lang-btn" data-lang-btn="en">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="ar">AR</button>
+            <button type="button" class="lang-btn" data-lang-btn="fa">FA</button>
+          </div>
+          <a class="nav-cta" href="index.html#contact" data-i18n="cta.contactTeam">Contact Team</a>
+        </div>
       </header>
 
       <main>
         <section class="page-hero parallax-section">
-          <p class="eyebrow reveal">About Rex Energy</p>
-          <h1 class="reveal">A refinery partner built for clarity, reliability, and commercial confidence.</h1>
-          <p class="hero-text reveal">
-            Rex Energy is positioned to support industrial customers who value
-            disciplined refining operations, practical coordination, and a responsive
-            energy partner anchored in the UAE.
-          </p>
+          <p class="eyebrow reveal" data-i18n="about.hero.eyebrow">About Rex Energy</p>
+          <h1 class="reveal" data-i18n="about.hero.title">A refinery partner built for clarity, reliability, and commercial confidence.</h1>
+          <p class="hero-text reveal" data-i18n="about.hero.text">Rex Energy is positioned to support industrial customers who value disciplined refining operations, practical coordination, and a responsive energy partner anchored in the UAE.</p>
         </section>
 
         <section class="section">
           <div class="section-heading reveal">
-            <p class="eyebrow">What Drives Us</p>
-            <h2>Operational trust is earned through consistency.</h2>
+            <p class="eyebrow" data-i18n="about.values.eyebrow">What Drives Us</p>
+            <h2 data-i18n="about.values.title">Operational trust is earned through consistency.</h2>
           </div>
           <div class="three-column stagger-group">
             <article class="glass-card reveal">
-              <h3>Process Discipline</h3>
-              <p>We prioritize structured execution, oversight, and clear coordination across refinery workflows.</p>
+              <h3 data-i18n="about.values.card1Title">Process Discipline</h3>
+              <p data-i18n="about.values.card1Text">We prioritize structured execution, oversight, and clear coordination across refinery workflows.</p>
             </article>
             <article class="glass-card reveal">
-              <h3>Commercial Readiness</h3>
-              <p>We support clients with a practical, partnership-led approach to communication and delivery planning.</p>
+              <h3 data-i18n="about.values.card2Title">Commercial Readiness</h3>
+              <p data-i18n="about.values.card2Text">We support clients with a practical, partnership-led approach to communication and delivery planning.</p>
             </article>
             <article class="glass-card reveal">
-              <h3>Regional Positioning</h3>
-              <p>Our UAE presence aligns us with one of the most strategically connected energy corridors in the world.</p>
+              <h3 data-i18n="about.values.card3Title">Regional Positioning</h3>
+              <p data-i18n="about.values.card3Text">Our UAE presence aligns us with one of the most strategically connected energy corridors in the world.</p>
             </article>
           </div>
         </section>
 
         <section class="section timeline-section">
           <div class="section-heading reveal">
-            <p class="eyebrow">Approach</p>
-            <h2>How we engage with partners.</h2>
+            <p class="eyebrow" data-i18n="about.approach.eyebrow">Approach</p>
+            <h2 data-i18n="about.approach.title">How we engage with partners.</h2>
           </div>
           <div class="timeline">
             <article class="timeline-item reveal">
               <span>01</span>
               <div>
-                <h3>Understand the requirement</h3>
-                <p>We begin with the commercial or operational need and align the right contact path immediately.</p>
+                <h3 data-i18n="about.approach.step1Title">Understand the requirement</h3>
+                <p data-i18n="about.approach.step1Text">We begin with the commercial or operational need and align the right contact path immediately.</p>
               </div>
             </article>
             <article class="timeline-item reveal">
               <span>02</span>
               <div>
-                <h3>Coordinate the scope</h3>
-                <p>Refining, storage, and logistics considerations are framed early to reduce friction later.</p>
+                <h3 data-i18n="about.approach.step2Title">Coordinate the scope</h3>
+                <p data-i18n="about.approach.step2Text">Refining, storage, and logistics considerations are framed early to reduce friction later.</p>
               </div>
             </article>
             <article class="timeline-item reveal">
               <span>03</span>
               <div>
-                <h3>Move with precision</h3>
-                <p>Execution depends on timely communication, visibility, and a disciplined industrial mindset.</p>
+                <h3 data-i18n="about.approach.step3Title">Move with precision</h3>
+                <p data-i18n="about.approach.step3Text">Execution depends on timely communication, visibility, and a disciplined industrial mindset.</p>
               </div>
             </article>
           </div>
@@ -101,17 +99,44 @@
 
       <footer class="site-footer reveal">
         <div>
-          <strong>Rex Energy</strong>
-          <p>Industrial refining and energy coordination from the UAE.</p>
+          <strong data-i18n="brand.name">Rex Energy</strong>
+          <p data-i18n="footer.tagline">Industrial refining and energy coordination from the UAE.</p>
         </div>
         <div class="footer-links">
-          <a href="index.html">Home</a>
-          <a href="services.html">Services</a>
-          <a href="careers.html">Careers</a>
-          <a href="index.html#contact">Contact</a>
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="services.html" data-i18n="nav.services">Services</a>
+          <a href="careers.html" data-i18n="nav.careers">Careers</a>
+          <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
         </div>
       </footer>
     </div>
+    <script src="translations.js"></script>
     <script src="script.js"></script>
+    <script>
+    (function() {
+      const canvas = document.getElementById('bg-canvas');
+      const ctx = canvas.getContext('2d');
+      let W, H, time = 0;
+      function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
+      resize(); window.addEventListener('resize', resize);
+      const particles = Array.from({ length: 80 }, () => ({ x: Math.random(), y: Math.random(), vx: (Math.random()-.5)*0.0003, vy: (Math.random()-.5)*0.0003, size: Math.random()*1+0.2, opacity: Math.random()*0.3+0.04, gold: Math.random()>0.7 }));
+      function draw() {
+        time += 0.008; ctx.clearRect(0, 0, W, H);
+        particles.forEach(p => {
+          p.x += p.vx; p.y += p.vy;
+          if (p.x<0) p.x=1; if (p.x>1) p.x=0; if (p.y<0) p.y=1; if (p.y>1) p.y=0;
+          ctx.beginPath(); ctx.arc(p.x*W, p.y*H, p.size, 0, Math.PI*2);
+          ctx.fillStyle = p.gold ? `rgba(200,164,90,${p.opacity})` : `rgba(100,120,150,${p.opacity*0.4})`;
+          ctx.fill();
+        });
+        const scanY = ((time*20)%(H+60))-30;
+        const sg = ctx.createLinearGradient(0,scanY-30,0,scanY+30);
+        sg.addColorStop(0,'rgba(200,164,90,0)'); sg.addColorStop(.5,'rgba(200,164,90,0.01)'); sg.addColorStop(1,'rgba(200,164,90,0)');
+        ctx.fillStyle=sg; ctx.fillRect(0,scanY-30,W,60);
+        requestAnimationFrame(draw);
+      }
+      draw();
+    })();
+    </script>
   </body>
 </html>
